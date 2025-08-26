@@ -1,0 +1,349 @@
+{
+  "project": {
+    "id": "shape-form-development-2020",
+    "name": "Shape Form Development",
+    "slug": "shape-form-development",
+    "status": "completed",
+    "type": "commercial",
+    "category": "experimental",
+    "tags": ["experimental", "commercial", "parametric", "random-shapes", "pathing-building", "modern"],
+    
+    "dates": {
+      "start": "2020-01-15",
+      "completion": "2020-11-30",
+      "publication": "2021-02-20"
+    },
+    
+    "location": {
+      "address": "Innovation District",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "climate_zone": "3B"
+    },
+    
+    "team": {
+      "architect": "Alex Chen",
+      "firm": "Alex Chen Architecture & Design",
+      "client": "Tech Innovation Corp",
+      "contractor": "Modern Builders",
+      "structural_engineer": "Advanced Structural Systems",
+      "parametric_specialist": "Digital Design Lab",
+      "photographer": "Contemporary Photography",
+      "render_artist": "3D Visual Studio"
+    },
+    
+    "specifications": {
+      "size": {
+        "total_area": 15000,
+        "unit": "sq_ft",
+        "site_area": 25000,
+        "site_unit": "sq_ft",
+        "height": 45,
+        "height_unit": "ft",
+        "floors": 3
+      },
+      
+      "materials": {
+        "primary": ["curved glass", "steel", "concrete"],
+        "secondary": ["aluminum", "composite panels", "titanium"],
+        "finishes": ["polished concrete", "anodized aluminum", "textured glass"],
+        "sustainability": {
+          "recycled_content": 60,
+          "local_materials": 70,
+          "renewable_materials": 40
+        }
+      },
+      
+      "systems": {
+        "structure": "Parametric steel frame with curved glass facade",
+        "lighting": "Dynamic LED system with natural light integration",
+        "climate_control": "Smart HVAC with individual zone control",
+        "electrical": "Advanced building management system",
+        "plumbing": "Water-efficient fixtures with smart monitoring",
+        "technology": "IoT integration throughout building"
+      },
+      
+      "sustainability": {
+        "leed_rating": "gold",
+        "energy_efficiency": "40% improvement over baseline",
+        "water_efficiency": "35% reduction",
+        "waste_reduction": "75% construction waste diverted",
+        "indoor_air_quality": "excellent",
+        "certifications": ["LEED Gold", "California Green Building Standards"]
+      }
+    },
+    
+    "budget": {
+      "total_cost": 8500000,
+      "currency": "USD",
+      "cost_per_sqft": 567,
+      "breakdown": {
+        "construction": 6000000,
+        "design_fees": 850000,
+        "materials": 1200000,
+        "technology": 300000,
+        "landscaping": 150000
+      }
+    },
+    
+    "awards": [
+      {
+        "name": "AIA Innovation Award",
+        "year": 2021,
+        "category": "Commercial Design",
+        "organization": "American Institute of Architects"
+      },
+      {
+        "name": "Parametric Design Excellence",
+        "year": 2021,
+        "category": "Digital Innovation",
+        "organization": "Design Technology Institute"
+      }
+    ],
+    
+    "publications": [
+      {
+        "title": "The Future of Form",
+        "publication": "Architectural Record",
+        "date": "2021-03-15",
+        "url": "https://example.com/article",
+        "type": "feature"
+      }
+    ],
+    
+    "media": {
+      "images": {
+        "hero": [
+          {
+            "filename": "shape-form-exterior-hero.jpg",
+            "path": "images/hero/shape-form-exterior-hero.jpg",
+            "alt": "Shape Form Development Exterior",
+            "caption": "Main exterior view showing parametric facade design",
+            "dimensions": "1920x1080",
+            "file_size": "2MB",
+            "photographer": "Contemporary Photography",
+            "date_taken": "2020-12-15"
+          }
+        ],
+        "gallery": [
+          {
+            "filename": "shape-form-interior-atrium.jpg",
+            "path": "images/gallery/shape-form-interior-atrium.jpg",
+            "alt": "Central Atrium",
+            "caption": "Central atrium with flowing organic forms",
+            "dimensions": "1200x800",
+            "file_size": "1.2MB",
+            "photographer": "Contemporary Photography",
+            "date_taken": "2020-12-15"
+          }
+        ],
+        "details": [
+          {
+            "filename": "shape-form-facade-detail.jpg",
+            "path": "images/details/shape-form-facade-detail.jpg",
+            "alt": "Facade Detail",
+            "caption": "Detail of parametric glass facade system",
+            "dimensions": "800x600",
+            "file_size": "600KB",
+            "photographer": "Contemporary Photography",
+            "date_taken": "2020-12-15"
+          }
+        ],
+        "process": [
+          {
+            "filename": "shape-form-parametric-study-01.jpg",
+            "path": "images/process/shape-form-parametric-study-01.jpg",
+            "alt": "Parametric Study 1",
+            "caption": "Initial parametric form generation studies",
+            "dimensions": "1200x800",
+            "file_size": "1MB",
+            "photographer": "Contemporary Photography",
+            "date_taken": "2020-02-15"
+          }
+        ],
+        "plans": [
+          {
+            "filename": "shape-form-floor-plan.jpg",
+            "path": "images/plans/shape-form-floor-plan.jpg",
+            "alt": "Floor Plan",
+            "caption": "Floor plan showing organic spatial organization",
+            "dimensions": "2400x1800",
+            "file_size": "4MB",
+            "type": "floor_plan",
+            "scale": "1/8\" = 1'-0\""
+          }
+        ]
+      },
+      
+      "videos": {
+        "walkthrough": [
+          {
+            "filename": "shape-form-walkthrough.mp4",
+            "path": "videos/walkthrough/shape-form-walkthrough.mp4",
+            "title": "Shape Form Development Walkthrough",
+            "description": "Complete walkthrough of the parametric building",
+            "duration": "00:03:15",
+            "resolution": "1920x1080",
+            "file_size": "75MB",
+            "format": "MP4"
+          }
+        ],
+        "process": [
+          {
+            "filename": "shape-form-construction-timelapse.mp4",
+            "path": "videos/process/shape-form-construction-timelapse.mp4",
+            "title": "Construction Timelapse",
+            "description": "Timelapse of the parametric construction process",
+            "duration": "00:02:30",
+            "resolution": "1280x720",
+            "file_size": "45MB",
+            "format": "MP4"
+          }
+        ]
+      },
+      
+      "models": {
+        "rhino": [
+          {
+            "filename": "shape-form-parametric-model.3dm",
+            "path": "models/rhino/shape-form-parametric-model.3dm",
+            "version": "7",
+            "file_size": "25MB",
+            "description": "Main parametric design model"
+          }
+        ],
+        "grasshopper": [
+          {
+            "filename": "shape-form-algorithm.gh",
+            "path": "models/grasshopper/shape-form-algorithm.gh",
+            "version": "1.0",
+            "file_size": "2MB",
+            "description": "Parametric algorithm for form generation"
+          }
+        ],
+        "renders": [
+          {
+            "filename": "shape-form-exterior-render.jpg",
+            "path": "models/renders/shape-form-exterior-render.jpg",
+            "software": "V-Ray",
+            "resolution": "3840x2160",
+            "file_size": "15MB",
+            "lighting_setup": "daylight",
+            "description": "Exterior render with natural lighting"
+          }
+        ]
+      },
+      
+      "documents": {
+        "specifications": [
+          {
+            "filename": "shape-form-specifications.pdf",
+            "path": "documents/specifications/shape-form-specifications.pdf",
+            "title": "Technical Specifications",
+            "pages": 85,
+            "file_size": "12MB",
+            "version": "1.0"
+          }
+        ],
+        "presentations": [
+          {
+            "filename": "shape-form-client-presentation.pdf",
+            "path": "documents/presentations/shape-form-client-presentation.pdf",
+            "title": "Client Presentation",
+            "pages": 45,
+            "file_size": "20MB",
+            "version": "final"
+          }
+        ]
+      }
+    },
+    
+    "description": {
+      "short": "A groundbreaking commercial building that explores the intersection of parametric design and organic form, creating a dynamic workspace for innovation.",
+      "long": "The Shape Form Development represents a groundbreaking exploration of parametric architecture, where algorithmic design meets organic form to create a dynamic commercial space. This 15,000-square-foot building challenges conventional notions of workspace design while providing an inspiring environment for creative collaboration.",
+      "concept": "The design concept emerged from the exploration of random shape generation algorithms, creating a building that appears to grow organically from its site. The parametric facade system responds to environmental conditions while creating unique interior spaces that flow naturally from one to another.",
+      "challenges": [
+        "Developing parametric algorithms for random but functional form generation",
+        "Creating a structural system that could accommodate complex curved forms",
+        "Integrating advanced building systems within organic spaces",
+        "Balancing aesthetic innovation with practical functionality"
+      ],
+      "solutions": [
+        "Custom parametric algorithms with built-in functional constraints",
+        "Advanced steel frame system with curved glass facade technology",
+        "Smart building systems that adapt to organic spatial configurations",
+        "Iterative design process balancing form and function"
+      ]
+    },
+    
+    "features": {
+      "architectural": [
+        "Parametric facade system with dynamic glass panels",
+        "Organic interior spaces with flowing circulation",
+        "Central atrium with natural light penetration",
+        "Flexible workspace configurations"
+      ],
+      "sustainable": [
+        "Dynamic facade that responds to solar conditions",
+        "High-performance glazing with integrated shading",
+        "Energy-efficient building systems",
+        "Natural ventilation strategies"
+      ],
+      "technological": [
+        "IoT integration throughout building",
+        "Smart building management system",
+        "Dynamic lighting that responds to occupancy",
+        "Advanced climate control with individual zone management"
+      ]
+    },
+    
+    "impact": {
+      "environmental": {
+        "energy_savings": "40% through smart systems",
+        "water_savings": "35% through efficient fixtures",
+        "carbon_reduction": "30% through sustainable design",
+        "waste_diverted": "75% construction waste diverted"
+      },
+      "social": {
+        "community_engagement": "Innovation hub for local tech community",
+        "educational_value": "Demonstration of parametric design possibilities",
+        "accessibility": "Universal design principles throughout"
+      },
+      "economic": {
+        "construction_cost": "Premium for innovative design",
+        "operating_cost": "25% reduction through smart systems",
+        "property_value": "Significant increase due to unique design"
+      }
+    },
+    
+    "lessons_learned": [
+      "Parametric design requires careful balance of randomness and function",
+      "Advanced construction techniques can accommodate complex forms",
+      "Smart building systems enhance both sustainability and user experience",
+      "Innovation in form can drive innovation in function"
+    ],
+    
+    "future_considerations": [
+      "Potential for adaptive facade systems",
+      "Integration of renewable energy systems",
+      "Expansion of IoT capabilities",
+      "Development of similar projects for other clients"
+    ],
+    
+    "metadata": {
+      "created": "2020-01-15T10:00:00Z",
+      "last_updated": "2021-02-20T14:30:00Z",
+      "version": "1.0",
+      "author": "Alex Chen",
+      "tags": ["experimental", "commercial", "parametric", "random-shapes", "pathing-building", "modern", "innovation"],
+      "visibility": "public",
+      "featured": true,
+      "portfolio_order": 2
+    }
+  }
+}

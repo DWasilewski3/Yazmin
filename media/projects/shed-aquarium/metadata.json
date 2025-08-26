@@ -1,0 +1,324 @@
+{
+  "project": {
+    "id": "shed-aquarium-2019",
+    "name": "Shed Aquarium",
+    "slug": "shed-aquarium",
+    "status": "completed",
+    "type": "residential",
+    "category": "experimental",
+    "tags": ["experimental", "residential", "aquarium", "multifunctional", "sustainable"],
+    
+    "dates": {
+      "start": "2019-03-01",
+      "completion": "2019-08-30",
+      "publication": "2020-01-15"
+    },
+    
+    "location": {
+      "address": "Private Residence",
+      "city": "Napa Valley",
+      "state": "CA",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 38.2975,
+        "longitude": -122.2869
+      },
+      "climate_zone": "3B"
+    },
+    
+    "team": {
+      "architect": "Alex Chen",
+      "firm": "Alex Chen Architecture & Design",
+      "client": "Private Client",
+      "contractor": "Custom Builders",
+      "structural_engineer": "Marine Engineering Solutions",
+      "aquarium_specialist": "Aquatic Design Group",
+      "photographer": "Studio Photography",
+      "render_artist": "Digital Visuals"
+    },
+    
+    "specifications": {
+      "size": {
+        "total_area": 200,
+        "unit": "sq_ft",
+        "site_area": 1000,
+        "site_unit": "sq_ft",
+        "height": 12,
+        "height_unit": "ft",
+        "floors": 1
+      },
+      
+      "materials": {
+        "primary": ["reclaimed redwood", "tempered glass", "stainless steel"],
+        "secondary": ["marine-grade plywood", "epoxy resin", "aluminum"],
+        "finishes": ["marine paint", "waterproof sealants", "natural wood oil"],
+        "sustainability": {
+          "recycled_content": 75,
+          "local_materials": 80,
+          "renewable_materials": 60
+        }
+      },
+      
+      "systems": {
+        "aquarium": "500-gallon saltwater system",
+        "filtration": "Multi-stage filtration with protein skimmer",
+        "lighting": "LED reef lighting with natural light integration",
+        "climate_control": "Temperature and humidity control system",
+        "electrical": "Solar-powered backup system",
+        "plumbing": "Automated water change system"
+      },
+      
+      "sustainability": {
+        "energy_efficiency": "solar-powered systems",
+        "water_efficiency": "closed-loop aquarium system",
+        "waste_reduction": "reclaimed materials",
+        "indoor_air_quality": "natural ventilation",
+        "certifications": ["California Green Building Standards"]
+      }
+    },
+    
+    "budget": {
+      "total_cost": 85000,
+      "currency": "USD",
+      "cost_per_sqft": 425,
+      "breakdown": {
+        "construction": 45000,
+        "aquarium_system": 25000,
+        "materials": 10000,
+        "electrical": 3000,
+        "contingency": 2000
+      }
+    },
+    
+    "awards": [
+      {
+        "name": "California Design Award",
+        "year": 2019,
+        "category": "Innovative Residential",
+        "organization": "California Design Awards"
+      }
+    ],
+    
+    "publications": [
+      {
+        "title": "Small Spaces, Big Impact",
+        "publication": "Metropolis Magazine",
+        "date": "2020-06-15",
+        "url": "https://example.com/article",
+        "type": "feature"
+      }
+    ],
+    
+    "media": {
+      "images": {
+        "hero": [
+          {
+            "filename": "shed-aquarium-exterior-hero.jpg",
+            "path": "images/hero/shed-aquarium-exterior-hero.jpg",
+            "alt": "Shed Aquarium Exterior View",
+            "caption": "Main exterior view showing the transformed shed structure",
+            "dimensions": "1920x1080",
+            "file_size": "1.5MB",
+            "photographer": "Studio Photography",
+            "date_taken": "2019-09-15"
+          }
+        ],
+        "gallery": [
+          {
+            "filename": "shed-aquarium-interior-aquarium.jpg",
+            "path": "images/gallery/shed-aquarium-interior-aquarium.jpg",
+            "alt": "Aquarium Interior View",
+            "caption": "Main aquarium display with integrated lighting",
+            "dimensions": "1200x800",
+            "file_size": "900KB",
+            "photographer": "Studio Photography",
+            "date_taken": "2019-09-15"
+          }
+        ],
+        "details": [
+          {
+            "filename": "shed-aquarium-filtration-system.jpg",
+            "path": "images/details/shed-aquarium-filtration-system.jpg",
+            "alt": "Filtration System Detail",
+            "caption": "Multi-stage filtration system behind aquarium",
+            "dimensions": "800x600",
+            "file_size": "500KB",
+            "photographer": "Studio Photography",
+            "date_taken": "2019-09-15"
+          }
+        ],
+        "process": [
+          {
+            "filename": "shed-aquarium-construction-01.jpg",
+            "path": "images/process/shed-aquarium-construction-01.jpg",
+            "alt": "Construction Phase 1",
+            "caption": "Original shed structure before transformation",
+            "dimensions": "1200x800",
+            "file_size": "1MB",
+            "photographer": "Studio Photography",
+            "date_taken": "2019-03-15"
+          }
+        ],
+        "plans": [
+          {
+            "filename": "shed-aquarium-floor-plan.jpg",
+            "path": "images/plans/shed-aquarium-floor-plan.jpg",
+            "alt": "Floor Plan",
+            "caption": "Floor plan showing aquarium and storage layout",
+            "dimensions": "2400x1800",
+            "file_size": "3MB",
+            "type": "floor_plan",
+            "scale": "1/4\" = 1'-0\""
+          }
+        ]
+      },
+      
+      "videos": {
+        "walkthrough": [
+          {
+            "filename": "shed-aquarium-walkthrough.mp4",
+            "path": "videos/walkthrough/shed-aquarium-walkthrough.mp4",
+            "title": "Shed Aquarium Walkthrough",
+            "description": "Complete walkthrough of the transformed shed",
+            "duration": "00:01:45",
+            "resolution": "1920x1080",
+            "file_size": "35MB",
+            "format": "MP4"
+          }
+        ],
+        "process": [
+          {
+            "filename": "shed-aquarium-construction-timelapse.mp4",
+            "path": "videos/process/shed-aquarium-construction-timelapse.mp4",
+            "title": "Construction Timelapse",
+            "description": "Timelapse of the shed transformation process",
+            "duration": "00:01:20",
+            "resolution": "1280x720",
+            "file_size": "20MB",
+            "format": "MP4"
+          }
+        ]
+      },
+      
+      "models": {
+        "sketchup": [
+          {
+            "filename": "shed-aquarium-main-model.skp",
+            "path": "models/sketchup/shed-aquarium-main-model.skp",
+            "version": "2019",
+            "polygon_count": 250000,
+            "file_size": "8MB",
+            "description": "Main architectural model with aquarium integration"
+          }
+        ],
+        "renders": [
+          {
+            "filename": "shed-aquarium-interior-render.jpg",
+            "path": "models/renders/shed-aquarium-interior-render.jpg",
+            "software": "V-Ray",
+            "resolution": "1920x1080",
+            "file_size": "8MB",
+            "lighting_setup": "aquarium_lighting",
+            "description": "Interior render with aquarium lighting effects"
+          }
+        ]
+      },
+      
+      "documents": {
+        "specifications": [
+          {
+            "filename": "shed-aquarium-specifications.pdf",
+            "path": "documents/specifications/shed-aquarium-specifications.pdf",
+            "title": "Technical Specifications",
+            "pages": 25,
+            "file_size": "5MB",
+            "version": "1.0"
+          }
+        ]
+      }
+    },
+    
+    "description": {
+      "short": "A unique fusion of utility and beauty, transforming a simple garden shed into an extraordinary aquatic showcase.",
+      "long": "The Shed Aquarium project represents a unique fusion of utility and beauty, transforming a simple garden shed into an extraordinary aquatic showcase. This experimental residential project challenges conventional notions of space utilization while creating a serene environment that bridges indoor and outdoor living.",
+      "concept": "The design began with the question: 'What if a storage space could become a living, breathing ecosystem?' The result is a 200-square-foot structure that houses both practical storage and a sophisticated aquarium system, creating a meditative space that serves multiple functions.",
+      "challenges": [
+        "Integrating a large aquarium system into a small space",
+        "Maintaining proper environmental conditions for marine life",
+        "Creating storage solutions that don't compromise aquarium access",
+        "Ensuring structural integrity for water weight and humidity"
+      ],
+      "solutions": [
+        "Custom-designed aquarium with integrated filtration system",
+        "Climate-controlled environment with humidity management",
+        "Hidden storage compartments behind aquarium walls",
+        "Reinforced structure with marine-grade materials"
+      ]
+    },
+    
+    "features": {
+      "architectural": [
+        "Integrated 500-gallon saltwater aquarium system",
+        "Hidden storage compartments behind aquarium walls",
+        "Custom lighting design that mimics natural underwater conditions",
+        "Climate-controlled environment for both storage and aquatic life"
+      ],
+      "sustainable": [
+        "Solar-powered filtration system",
+        "Reclaimed redwood siding and sustainable materials",
+        "Energy-efficient LED lighting",
+        "Water recycling and conservation systems"
+      ],
+      "technological": [
+        "Automated water change system",
+        "Multi-stage filtration with protein skimmer",
+        "Temperature and humidity monitoring",
+        "LED reef lighting with programmable cycles"
+      ]
+    },
+    
+    "impact": {
+      "environmental": {
+        "energy_savings": "40% through solar power",
+        "water_savings": "30% through recycling system",
+        "carbon_reduction": "25% through sustainable materials",
+        "waste_diverted": "80% construction waste diverted"
+      },
+      "social": {
+        "community_engagement": "Educational demonstration project",
+        "educational_value": "Shows potential of small space transformation",
+        "accessibility": "Creates accessible nature experience"
+      },
+      "economic": {
+        "construction_cost": "Reasonable cost for unique feature",
+        "operating_cost": "Low maintenance through automation",
+        "property_value": "Significant increase due to unique feature"
+      }
+    },
+    
+    "lessons_learned": [
+      "Small spaces can accommodate complex systems with careful planning",
+      "Integration of natural elements enhances both function and aesthetics",
+      "Automation systems reduce maintenance requirements",
+      "Reclaimed materials can be successfully used in specialized applications"
+    ],
+    
+    "future_considerations": [
+      "Potential for additional aquarium systems",
+      "Integration with home automation systems",
+      "Expansion of educational programming",
+      "Development of similar projects for other clients"
+    ],
+    
+    "metadata": {
+      "created": "2019-03-01T10:00:00Z",
+      "last_updated": "2020-01-15T14:30:00Z",
+      "version": "1.0",
+      "author": "Alex Chen",
+      "tags": ["experimental", "residential", "aquarium", "multifunctional", "sustainable", "small-space"],
+      "visibility": "public",
+      "featured": true,
+      "portfolio_order": 1
+    }
+  }
+}

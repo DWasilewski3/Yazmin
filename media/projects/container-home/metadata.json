@@ -1,0 +1,365 @@
+{
+  "project": {
+    "id": "container-home-2021",
+    "name": "Sustainable Container Home",
+    "slug": "container-home",
+    "status": "completed",
+    "type": "residential",
+    "category": "sustainable",
+    "tags": ["sustainable", "residential", "container", "eco-friendly", "modular", "off-grid"],
+    
+    "dates": {
+      "start": "2021-03-01",
+      "completion": "2021-10-15",
+      "publication": "2022-01-10"
+    },
+    
+    "location": {
+      "address": "Eco Valley",
+      "city": "Boulder",
+      "state": "CO",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 40.0150,
+        "longitude": -105.2705
+      },
+      "climate_zone": "5B"
+    },
+    
+    "team": {
+      "architect": "Alex Chen",
+      "firm": "Alex Chen Architecture & Design",
+      "client": "Eco-Conscious Family",
+      "contractor": "Green Builders",
+      "structural_engineer": "Sustainable Engineering",
+      "sustainability_consultant": "Green Building Institute",
+      "photographer": "Eco Photography",
+      "render_artist": "Sustainable Visuals"
+    },
+    
+    "specifications": {
+      "size": {
+        "total_area": 1800,
+        "unit": "sq_ft",
+        "site_area": 8000,
+        "site_unit": "sq_ft",
+        "height": 20,
+        "height_unit": "ft",
+        "floors": 2
+      },
+      
+      "materials": {
+        "primary": ["recycled shipping containers", "reclaimed wood", "steel"],
+        "secondary": ["bamboo", "cork", "recycled glass"],
+        "finishes": ["natural oils", "low-voc paint", "recycled metal"],
+        "sustainability": {
+          "recycled_content": 95,
+          "local_materials": 85,
+          "renewable_materials": 80
+        }
+      },
+      
+      "systems": {
+        "structure": "Modified shipping containers with steel reinforcement",
+        "heating": "Passive solar with radiant floor heating",
+        "cooling": "Natural ventilation with ceiling fans",
+        "lighting": "LED with daylight sensors and solar tubes",
+        "electrical": "Solar panels with battery storage",
+        "plumbing": "Rainwater harvesting with greywater system",
+        "waste": "Composting toilet system"
+      },
+      
+      "sustainability": {
+        "leed_rating": "platinum",
+        "energy_efficiency": "net-zero",
+        "water_efficiency": "60% reduction",
+        "waste_reduction": "95% construction waste diverted",
+        "indoor_air_quality": "excellent",
+        "certifications": ["LEED Platinum", "Passive House", "Living Building Challenge"]
+      }
+    },
+    
+    "budget": {
+      "total_cost": 450000,
+      "currency": "USD",
+      "cost_per_sqft": 250,
+      "breakdown": {
+        "containers": 60000,
+        "construction": 250000,
+        "solar_system": 80000,
+        "materials": 40000,
+        "permits": 15000,
+        "landscaping": 10000
+      }
+    },
+    
+    "awards": [
+      {
+        "name": "AIA COTE Top Ten Award",
+        "year": 2022,
+        "category": "Sustainable Design",
+        "organization": "American Institute of Architects"
+      },
+      {
+        "name": "Green Building Award",
+        "year": 2022,
+        "category": "Residential",
+        "organization": "US Green Building Council"
+      }
+    ],
+    
+    "publications": [
+      {
+        "title": "Living Lightly on the Land",
+        "publication": "Dwell Magazine",
+        "date": "2022-02-15",
+        "url": "https://example.com/article",
+        "type": "feature"
+      }
+    ],
+    
+    "media": {
+      "images": {
+        "hero": [
+          {
+            "filename": "container-home-exterior-hero.jpg",
+            "path": "images/hero/container-home-exterior-hero.jpg",
+            "alt": "Container Home Exterior",
+            "caption": "Main exterior view showing sustainable container design",
+            "dimensions": "1920x1080",
+            "file_size": "1.8MB",
+            "photographer": "Eco Photography",
+            "date_taken": "2021-11-15"
+          }
+        ],
+        "gallery": [
+          {
+            "filename": "container-home-interior-living.jpg",
+            "path": "images/gallery/container-home-interior-living.jpg",
+            "alt": "Living Room Interior",
+            "caption": "Open living space with natural light and sustainable materials",
+            "dimensions": "1200x800",
+            "file_size": "1MB",
+            "photographer": "Eco Photography",
+            "date_taken": "2021-11-15"
+          }
+        ],
+        "details": [
+          {
+            "filename": "container-home-solar-system.jpg",
+            "path": "images/details/container-home-solar-system.jpg",
+            "alt": "Solar System Detail",
+            "caption": "Solar panel installation and battery storage system",
+            "dimensions": "800x600",
+            "file_size": "600KB",
+            "photographer": "Eco Photography",
+            "date_taken": "2021-11-15"
+          }
+        ],
+        "process": [
+          {
+            "filename": "container-home-construction-01.jpg",
+            "path": "images/process/container-home-construction-01.jpg",
+            "alt": "Construction Phase 1",
+            "caption": "Shipping containers being prepared for modification",
+            "dimensions": "1200x800",
+            "file_size": "1.2MB",
+            "photographer": "Eco Photography",
+            "date_taken": "2021-04-15"
+          }
+        ],
+        "plans": [
+          {
+            "filename": "container-home-floor-plan.jpg",
+            "path": "images/plans/container-home-floor-plan.jpg",
+            "alt": "Floor Plan",
+            "caption": "Floor plan showing container layout and sustainable features",
+            "dimensions": "2400x1800",
+            "file_size": "3.5MB",
+            "type": "floor_plan",
+            "scale": "1/4\" = 1'-0\""
+          }
+        ]
+      },
+      
+      "videos": {
+        "walkthrough": [
+          {
+            "filename": "container-home-walkthrough.mp4",
+            "path": "videos/walkthrough/container-home-walkthrough.mp4",
+            "title": "Container Home Walkthrough",
+            "description": "Complete walkthrough of the sustainable container home",
+            "duration": "00:02:45",
+            "resolution": "1920x1080",
+            "file_size": "55MB",
+            "format": "MP4"
+          }
+        ],
+        "process": [
+          {
+            "filename": "container-home-construction-timelapse.mp4",
+            "path": "videos/process/container-home-construction-timelapse.mp4",
+            "title": "Construction Timelapse",
+            "description": "Timelapse of the container home construction process",
+            "duration": "00:01:50",
+            "resolution": "1280x720",
+            "file_size": "30MB",
+            "format": "MP4"
+          }
+        ],
+        "interviews": [
+          {
+            "filename": "container-home-client-interview.mp4",
+            "path": "videos/interviews/container-home-client-interview.mp4",
+            "title": "Client Interview",
+            "description": "Interview with the family about their sustainable living experience",
+            "duration": "00:04:30",
+            "resolution": "1920x1080",
+            "file_size": "70MB",
+            "format": "MP4"
+          }
+        ]
+      },
+      
+      "models": {
+        "sketchup": [
+          {
+            "filename": "container-home-main-model.skp",
+            "path": "models/sketchup/container-home-main-model.skp",
+            "version": "2021",
+            "polygon_count": 500000,
+            "file_size": "12MB",
+            "description": "Main architectural model with sustainable features"
+          }
+        ],
+        "revit": [
+          {
+            "filename": "container-home-revit-model.rvt",
+            "path": "models/revit/container-home-revit-model.rvt",
+            "version": "2022",
+            "file_size": "35MB",
+            "description": "BIM model for construction documentation"
+          }
+        ],
+        "renders": [
+          {
+            "filename": "container-home-exterior-render.jpg",
+            "path": "models/renders/container-home-exterior-render.jpg",
+            "software": "V-Ray",
+            "resolution": "1920x1080",
+            "file_size": "10MB",
+            "lighting_setup": "daylight",
+            "description": "Exterior render with natural lighting"
+          }
+        ]
+      },
+      
+      "documents": {
+        "specifications": [
+          {
+            "filename": "container-home-specifications.pdf",
+            "path": "documents/specifications/container-home-specifications.pdf",
+            "title": "Technical Specifications",
+            "pages": 60,
+            "file_size": "10MB",
+            "version": "1.0"
+          }
+        ],
+        "presentations": [
+          {
+            "filename": "container-home-client-presentation.pdf",
+            "path": "documents/presentations/container-home-client-presentation.pdf",
+            "title": "Client Presentation",
+            "pages": 35,
+            "file_size": "18MB",
+            "version": "final"
+          }
+        ]
+      }
+    },
+    
+    "description": {
+      "short": "A net-zero energy home built from recycled shipping containers, demonstrating sustainable living without compromising comfort or style.",
+      "long": "The Sustainable Container Home represents a comprehensive approach to eco-friendly residential architecture, transforming recycled shipping containers into a beautiful, functional, and completely sustainable living space. This 1,800-square-foot home demonstrates that sustainable design can be both practical and luxurious.",
+      "concept": "The design concept emerged from the desire to create a home that would have minimal environmental impact while providing all the comforts of modern living. Using recycled shipping containers as the primary structure, the design incorporates passive solar principles, renewable energy systems, and sustainable materials throughout.",
+      "challenges": [
+        "Modifying shipping containers for residential use while maintaining structural integrity",
+        "Achieving net-zero energy consumption in a challenging climate",
+        "Integrating sustainable systems without compromising aesthetics",
+        "Creating comfortable living spaces within container constraints"
+      ],
+      "solutions": [
+        "Strategic container placement and modification for optimal space utilization",
+        "Comprehensive solar system with battery storage and energy monitoring",
+        "Careful material selection and detailing for both sustainability and beauty",
+        "Innovative spatial planning that maximizes natural light and ventilation"
+      ]
+    },
+    
+    "features": {
+      "architectural": [
+        "Two-story design using four modified shipping containers",
+        "Open floor plan with flexible living spaces",
+        "Large windows for natural light and passive solar gain",
+        "Outdoor living spaces integrated with landscape"
+      ],
+      "sustainable": [
+        "Net-zero energy consumption through solar power",
+        "Rainwater harvesting and greywater recycling",
+        "Passive solar design with thermal mass",
+        "High-performance insulation and air sealing",
+        "Composting toilet system"
+      ],
+      "technological": [
+        "Smart home automation for energy management",
+        "Real-time energy monitoring dashboard",
+        "Automated shading and ventilation systems",
+        "High-efficiency appliances and fixtures"
+      ]
+    },
+    
+    "impact": {
+      "environmental": {
+        "energy_savings": "100% (net-zero)",
+        "water_savings": "60% through conservation systems",
+        "carbon_reduction": "90% through sustainable design",
+        "waste_diverted": "95% construction waste diverted"
+      },
+      "social": {
+        "community_engagement": "Educational demonstration project",
+        "educational_value": "Shows potential of sustainable living",
+        "accessibility": "Universal design principles"
+      },
+      "economic": {
+        "construction_cost": "Competitive with conventional construction",
+        "operating_cost": "Minimal due to net-zero design",
+        "property_value": "Significant increase due to sustainable features"
+      }
+    },
+    
+    "lessons_learned": [
+      "Shipping containers can be successfully adapted for comfortable residential use",
+      "Net-zero energy is achievable with careful system integration",
+      "Sustainable materials can create beautiful, durable finishes",
+      "Early planning of sustainable systems is crucial for success"
+    ],
+    
+    "future_considerations": [
+      "Potential for additional renewable energy systems",
+      "Expansion of rainwater harvesting for landscape irrigation",
+      "Integration of electric vehicle charging infrastructure",
+      "Development of similar projects for other clients"
+    ],
+    
+    "metadata": {
+      "created": "2021-03-01T10:00:00Z",
+      "last_updated": "2022-01-10T14:30:00Z",
+      "version": "1.0",
+      "author": "Alex Chen",
+      "tags": ["sustainable", "residential", "container", "eco-friendly", "modular", "off-grid", "net-zero"],
+      "visibility": "public",
+      "featured": true,
+      "portfolio_order": 3
+    }
+  }
+}

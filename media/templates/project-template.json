@@ -1,0 +1,379 @@
+{
+  "project": {
+    "id": "project-unique-id",
+    "name": "Project Name",
+    "slug": "project-name",
+    "status": "completed",
+    "type": "residential",
+    "category": "sustainable-design",
+    "tags": ["sustainable", "residential", "modern", "eco-friendly"],
+    
+    "dates": {
+      "start": "2021-01-15",
+      "completion": "2021-09-30",
+      "publication": "2022-03-15"
+    },
+    
+    "location": {
+      "address": "123 Main Street",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "climate_zone": "3B"
+    },
+    
+    "team": {
+      "architect": "Alex Chen",
+      "firm": "Alex Chen Architecture & Design",
+      "client": "Private Client",
+      "contractor": "ABC Construction",
+      "structural_engineer": "XYZ Engineering",
+      "mep_engineer": "DEF Systems",
+      "landscape_architect": "GHI Landscapes",
+      "interior_designer": "JKL Interiors",
+      "photographer": "MNO Photography",
+      "render_artist": "PQR Visuals"
+    },
+    
+    "specifications": {
+      "size": {
+        "total_area": 2400,
+        "unit": "sq_ft",
+        "site_area": 5000,
+        "site_unit": "sq_ft",
+        "height": 25,
+        "height_unit": "ft",
+        "floors": 2
+      },
+      
+      "materials": {
+        "primary": ["reclaimed wood", "steel", "glass"],
+        "secondary": ["concrete", "bamboo", "copper"],
+        "finishes": ["natural stone", "recycled metal", "low-voc paint"],
+        "sustainability": {
+          "recycled_content": 85,
+          "local_materials": 90,
+          "renewable_materials": 70
+        }
+      },
+      
+      "systems": {
+        "heating": "radiant floor heating",
+        "cooling": "passive cooling with ceiling fans",
+        "ventilation": "natural ventilation with heat recovery",
+        "lighting": "LED with daylight sensors",
+        "plumbing": "low-flow fixtures with greywater system",
+        "electrical": "solar panels with battery storage"
+      },
+      
+      "sustainability": {
+        "leed_rating": "platinum",
+        "energy_efficiency": "net-zero",
+        "water_efficiency": "50% reduction",
+        "waste_reduction": "90% construction waste diverted",
+        "indoor_air_quality": "excellent",
+        "certifications": ["LEED Platinum", "Passive House", "Living Building Challenge"]
+      }
+    },
+    
+    "budget": {
+      "total_cost": 850000,
+      "currency": "USD",
+      "cost_per_sqft": 354,
+      "breakdown": {
+        "construction": 650000,
+        "design_fees": 85000,
+        "permits": 25000,
+        "furnishings": 50000,
+        "landscaping": 35000,
+        "contingency": 10000
+      }
+    },
+    
+    "awards": [
+      {
+        "name": "AIA Honor Award",
+        "year": 2022,
+        "category": "Residential Design",
+        "organization": "American Institute of Architects"
+      }
+    ],
+    
+    "publications": [
+      {
+        "title": "Sustainable Living Redefined",
+        "publication": "Architectural Digest",
+        "date": "2022-03-15",
+        "url": "https://example.com/article",
+        "type": "feature"
+      }
+    ],
+    
+    "media": {
+      "images": {
+        "hero": [
+          {
+            "filename": "project-name-exterior-hero.jpg",
+            "path": "images/hero/project-name-exterior-hero.jpg",
+            "alt": "Project Name Exterior View",
+            "caption": "Main exterior view showing sustainable design elements",
+            "dimensions": "1920x1080",
+            "file_size": "1.2MB",
+            "photographer": "MNO Photography",
+            "date_taken": "2021-10-15"
+          }
+        ],
+        "gallery": [
+          {
+            "filename": "project-name-interior-living.jpg",
+            "path": "images/gallery/project-name-interior-living.jpg",
+            "alt": "Living Room Interior",
+            "caption": "Open concept living space with natural light",
+            "dimensions": "1200x800",
+            "file_size": "800KB",
+            "photographer": "MNO Photography",
+            "date_taken": "2021-10-15"
+          }
+        ],
+        "details": [
+          {
+            "filename": "project-name-material-detail.jpg",
+            "path": "images/details/project-name-material-detail.jpg",
+            "alt": "Material Detail",
+            "caption": "Close-up of sustainable material application",
+            "dimensions": "800x600",
+            "file_size": "400KB",
+            "photographer": "MNO Photography",
+            "date_taken": "2021-10-15"
+          }
+        ],
+        "process": [
+          {
+            "filename": "project-name-construction-01.jpg",
+            "path": "images/process/project-name-construction-01.jpg",
+            "alt": "Construction Phase 1",
+            "caption": "Foundation and structural work",
+            "dimensions": "1200x800",
+            "file_size": "900KB",
+            "photographer": "MNO Photography",
+            "date_taken": "2021-03-15"
+          }
+        ],
+        "plans": [
+          {
+            "filename": "project-name-floor-plan.jpg",
+            "path": "images/plans/project-name-floor-plan.jpg",
+            "alt": "Floor Plan",
+            "caption": "Main floor plan showing layout",
+            "dimensions": "2400x1800",
+            "file_size": "2.5MB",
+            "type": "floor_plan",
+            "scale": "1/4\" = 1'-0\""
+          }
+        ]
+      },
+      
+      "videos": {
+        "walkthrough": [
+          {
+            "filename": "project-name-walkthrough.mp4",
+            "path": "videos/walkthrough/project-name-walkthrough.mp4",
+            "title": "Project Walkthrough",
+            "description": "Complete walkthrough of the finished project",
+            "duration": "00:02:30",
+            "resolution": "1920x1080",
+            "file_size": "45MB",
+            "format": "MP4"
+          }
+        ],
+        "process": [
+          {
+            "filename": "project-name-construction-timelapse.mp4",
+            "path": "videos/process/project-name-construction-timelapse.mp4",
+            "title": "Construction Timelapse",
+            "description": "Timelapse of the entire construction process",
+            "duration": "00:01:45",
+            "resolution": "1280x720",
+            "file_size": "25MB",
+            "format": "MP4"
+          }
+        ],
+        "interviews": [
+          {
+            "filename": "project-name-client-interview.mp4",
+            "path": "videos/interviews/project-name-client-interview.mp4",
+            "title": "Client Interview",
+            "description": "Interview with the client about their experience",
+            "duration": "00:05:20",
+            "resolution": "1920x1080",
+            "file_size": "85MB",
+            "format": "MP4"
+          }
+        ]
+      },
+      
+      "models": {
+        "sketchup": [
+          {
+            "filename": "project-name-main-model.skp",
+            "path": "models/sketchup/project-name-main-model.skp",
+            "version": "2021",
+            "polygon_count": 850000,
+            "file_size": "15MB",
+            "description": "Main architectural model"
+          }
+        ],
+        "revit": [
+          {
+            "filename": "project-name-revit-model.rvt",
+            "path": "models/revit/project-name-revit-model.rvt",
+            "version": "2022",
+            "file_size": "45MB",
+            "description": "BIM model for construction documentation"
+          }
+        ],
+        "rhino": [
+          {
+            "filename": "project-name-parametric-model.3dm",
+            "path": "models/rhino/project-name-parametric-model.3dm",
+            "version": "7",
+            "file_size": "8MB",
+            "description": "Parametric design model"
+          }
+        ],
+        "renders": [
+          {
+            "filename": "project-name-exterior-render.jpg",
+            "path": "models/renders/project-name-exterior-render.jpg",
+            "software": "V-Ray",
+            "resolution": "3840x2160",
+            "file_size": "12MB",
+            "lighting_setup": "daylight",
+            "description": "Exterior render with natural lighting"
+          }
+        ]
+      },
+      
+      "documents": {
+        "specifications": [
+          {
+            "filename": "project-name-specifications.pdf",
+            "path": "documents/specifications/project-name-specifications.pdf",
+            "title": "Technical Specifications",
+            "pages": 45,
+            "file_size": "8MB",
+            "version": "1.0"
+          }
+        ],
+        "presentations": [
+          {
+            "filename": "project-name-client-presentation.pdf",
+            "path": "documents/presentations/project-name-client-presentation.pdf",
+            "title": "Client Presentation",
+            "pages": 25,
+            "file_size": "15MB",
+            "version": "final"
+          }
+        ],
+        "publications": [
+          {
+            "filename": "project-name-article.pdf",
+            "path": "documents/publications/project-name-article.pdf",
+            "title": "Published Article",
+            "publication": "Architectural Digest",
+            "pages": 8,
+            "file_size": "3MB"
+          }
+        ]
+      }
+    },
+    
+    "description": {
+      "short": "A sustainable residential project showcasing innovative design and eco-friendly materials.",
+      "long": "This project represents a comprehensive approach to sustainable residential architecture, combining innovative design with environmentally responsible materials and systems. The design prioritizes energy efficiency, natural light, and connection to the surrounding landscape while maintaining high aesthetic standards and functional requirements.",
+      "concept": "The design concept emerged from the client's desire for a home that would not only be beautiful and functional but also demonstrate a commitment to environmental responsibility. The project explores how sustainable design can create spaces that enhance daily living while minimizing environmental impact.",
+      "challenges": [
+        "Integrating passive solar design with modern aesthetics",
+        "Sourcing sustainable materials within budget constraints",
+        "Achieving net-zero energy consumption in a challenging climate",
+        "Balancing open floor plan with energy efficiency requirements"
+      ],
+      "solutions": [
+        "Strategic orientation and window placement for optimal solar gain",
+        "Partnership with local suppliers for sustainable materials",
+        "Advanced insulation and energy recovery systems",
+        "Innovative spatial planning that maximizes natural light and ventilation"
+      ]
+    },
+    
+    "features": {
+      "architectural": [
+        "Open floor plan with flexible living spaces",
+        "Large windows for natural light and views",
+        "Sustainable material palette",
+        "Integration with landscape design"
+      ],
+      "sustainable": [
+        "Solar panel system with battery storage",
+        "Rainwater harvesting system",
+        "Passive heating and cooling",
+        "High-performance insulation",
+        "Low-VOC materials throughout"
+      ],
+      "technological": [
+        "Smart home automation system",
+        "Energy monitoring dashboard",
+        "Automated shading systems",
+        "High-efficiency HVAC with heat recovery"
+      ]
+    },
+    
+    "impact": {
+      "environmental": {
+        "energy_savings": "100% (net-zero)",
+        "water_savings": "50%",
+        "carbon_reduction": "85%",
+        "waste_diverted": "90%"
+      },
+      "social": {
+        "community_engagement": "Local material sourcing",
+        "educational_value": "Demonstration project for sustainable design",
+        "accessibility": "Universal design principles"
+      },
+      "economic": {
+        "construction_cost": "15% premium for sustainable features",
+        "operating_cost": "60% reduction in utility bills",
+        "property_value": "25% increase due to sustainable features"
+      }
+    },
+    
+    "lessons_learned": [
+      "Early collaboration with contractors is essential for sustainable projects",
+      "Local material sourcing can reduce costs while supporting community",
+      "Client education about sustainable features improves satisfaction",
+      "Integrated design approach yields better results than add-on features"
+    ],
+    
+    "future_considerations": [
+      "Potential for additional renewable energy systems",
+      "Expansion of rainwater harvesting for landscape irrigation",
+      "Integration of electric vehicle charging infrastructure",
+      "Monitoring system for long-term performance analysis"
+    ],
+    
+    "metadata": {
+      "created": "2021-01-15T10:00:00Z",
+      "last_updated": "2022-03-15T14:30:00Z",
+      "version": "1.0",
+      "author": "Alex Chen",
+      "tags": ["sustainable", "residential", "modern", "eco-friendly", "net-zero"],
+      "visibility": "public",
+      "featured": true,
+      "portfolio_order": 1
+    }
+  }
+}

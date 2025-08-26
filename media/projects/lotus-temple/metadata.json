@@ -1,0 +1,363 @@
+{
+  "project": {
+    "id": "lotus-temple-2022",
+    "name": "Lotus Temple",
+    "slug": "lotus-temple",
+    "status": "completed",
+    "type": "cultural",
+    "category": "sacred-architecture",
+    "tags": ["cultural", "sacred", "lotus", "temple", "spiritual", "organic-forms", "meditation"],
+    
+    "dates": {
+      "start": "2022-01-15",
+      "completion": "2022-12-30",
+      "publication": "2023-03-15"
+    },
+    
+    "location": {
+      "address": "Sacred Valley",
+      "city": "Sedona",
+      "state": "AZ",
+      "country": "USA",
+      "coordinates": {
+        "latitude": 34.8697,
+        "longitude": -111.7610
+      },
+      "climate_zone": "3B"
+    },
+    
+    "team": {
+      "architect": "Alex Chen",
+      "firm": "Alex Chen Architecture & Design",
+      "client": "Spiritual Community Foundation",
+      "contractor": "Sacred Builders",
+      "structural_engineer": "Organic Structures",
+      "landscape_architect": "Sacred Landscapes",
+      "acoustics_specialist": "Harmonic Acoustics",
+      "photographer": "Sacred Photography",
+      "render_artist": "Spiritual Visuals"
+    },
+    
+    "specifications": {
+      "size": {
+        "total_area": 5000,
+        "unit": "sq_ft",
+        "site_area": 50000,
+        "site_unit": "sq_ft",
+        "height": 35,
+        "height_unit": "ft",
+        "floors": 1
+      },
+      
+      "materials": {
+        "primary": ["natural stone", "wood", "glass"],
+        "secondary": ["copper", "bronze", "marble"],
+        "finishes": ["natural stone", "polished wood", "stained glass"],
+        "sustainability": {
+          "recycled_content": 40,
+          "local_materials": 90,
+          "renewable_materials": 70
+        }
+      },
+      
+      "systems": {
+        "structure": "Organic concrete shell with stone cladding",
+        "lighting": "Natural light with LED accent lighting",
+        "climate_control": "Passive cooling with natural ventilation",
+        "electrical": "Minimal electrical with solar backup",
+        "acoustics": "Custom acoustic design for meditation",
+        "water": "Natural spring water integration"
+      },
+      
+      "sustainability": {
+        "energy_efficiency": "passive design principles",
+        "water_efficiency": "natural spring water system",
+        "waste_reduction": "minimal construction waste",
+        "indoor_air_quality": "excellent natural ventilation",
+        "certifications": ["Living Building Challenge", "Sacred Site Design"]
+      }
+    },
+    
+    "budget": {
+      "total_cost": 2500000,
+      "currency": "USD",
+      "cost_per_sqft": 500,
+      "breakdown": {
+        "construction": 1800000,
+        "materials": 400000,
+        "landscaping": 200000,
+        "artwork": 80000,
+        "permits": 20000
+      }
+    },
+    
+    "awards": [
+      {
+        "name": "AIA Religious Architecture Award",
+        "year": 2023,
+        "category": "Sacred Architecture",
+        "organization": "American Institute of Architects"
+      },
+      {
+        "name": "Sacred Architecture Excellence",
+        "year": 2023,
+        "category": "Spiritual Design",
+        "organization": "International Sacred Architecture Society"
+      }
+    ],
+    
+    "publications": [
+      {
+        "title": "The Lotus Blooms",
+        "publication": "Architectural Digest",
+        "date": "2023-04-20",
+        "url": "https://example.com/article",
+        "type": "feature"
+      }
+    ],
+    
+    "media": {
+      "images": {
+        "hero": [
+          {
+            "filename": "lotus-temple-exterior-hero.jpg",
+            "path": "images/hero/lotus-temple-exterior-hero.jpg",
+            "alt": "Lotus Temple Exterior",
+            "caption": "Main exterior view showing the lotus-inspired design",
+            "dimensions": "1920x1080",
+            "file_size": "2.2MB",
+            "photographer": "Sacred Photography",
+            "date_taken": "2023-01-15"
+          }
+        ],
+        "gallery": [
+          {
+            "filename": "lotus-temple-interior-sanctuary.jpg",
+            "path": "images/gallery/lotus-temple-interior-sanctuary.jpg",
+            "alt": "Main Sanctuary",
+            "caption": "Central sanctuary with natural light and organic forms",
+            "dimensions": "1200x800",
+            "file_size": "1.5MB",
+            "photographer": "Sacred Photography",
+            "date_taken": "2023-01-15"
+          }
+        ],
+        "details": [
+          {
+            "filename": "lotus-temple-stone-detail.jpg",
+            "path": "images/details/lotus-temple-stone-detail.jpg",
+            "alt": "Stone Detail",
+            "caption": "Detail of natural stone construction and organic forms",
+            "dimensions": "800x600",
+            "file_size": "800KB",
+            "photographer": "Sacred Photography",
+            "date_taken": "2023-01-15"
+          }
+        ],
+        "process": [
+          {
+            "filename": "lotus-temple-construction-01.jpg",
+            "path": "images/process/lotus-temple-construction-01.jpg",
+            "alt": "Construction Phase 1",
+            "caption": "Initial site preparation and foundation work",
+            "dimensions": "1200x800",
+            "file_size": "1.3MB",
+            "photographer": "Sacred Photography",
+            "date_taken": "2022-03-15"
+          }
+        ],
+        "plans": [
+          {
+            "filename": "lotus-temple-floor-plan.jpg",
+            "path": "images/plans/lotus-temple-floor-plan.jpg",
+            "alt": "Floor Plan",
+            "caption": "Floor plan showing lotus petal organization",
+            "dimensions": "2400x1800",
+            "file_size": "4.5MB",
+            "type": "floor_plan",
+            "scale": "1/8\" = 1'-0\""
+          }
+        ]
+      },
+      
+      "videos": {
+        "walkthrough": [
+          {
+            "filename": "lotus-temple-walkthrough.mp4",
+            "path": "videos/walkthrough/lotus-temple-walkthrough.mp4",
+            "title": "Lotus Temple Walkthrough",
+            "description": "Complete walkthrough of the sacred space",
+            "duration": "00:04:00",
+            "resolution": "1920x1080",
+            "file_size": "85MB",
+            "format": "MP4"
+          }
+        ],
+        "process": [
+          {
+            "filename": "lotus-temple-construction-timelapse.mp4",
+            "path": "videos/process/lotus-temple-construction-timelapse.mp4",
+            "title": "Construction Timelapse",
+            "description": "Timelapse of the temple construction process",
+            "duration": "00:03:00",
+            "resolution": "1280x720",
+            "file_size": "50MB",
+            "format": "MP4"
+          }
+        ],
+        "ceremonies": [
+          {
+            "filename": "lotus-temple-opening-ceremony.mp4",
+            "path": "videos/ceremonies/lotus-temple-opening-ceremony.mp4",
+            "title": "Opening Ceremony",
+            "description": "Sacred opening ceremony and blessing",
+            "duration": "00:15:30",
+            "resolution": "1920x1080",
+            "file_size": "200MB",
+            "format": "MP4"
+          }
+        ]
+      },
+      
+      "models": {
+        "sketchup": [
+          {
+            "filename": "lotus-temple-main-model.skp",
+            "path": "models/sketchup/lotus-temple-main-model.skp",
+            "version": "2022",
+            "polygon_count": 800000,
+            "file_size": "20MB",
+            "description": "Main architectural model with lotus form"
+          }
+        ],
+        "rhino": [
+          {
+            "filename": "lotus-temple-organic-model.3dm",
+            "path": "models/rhino/lotus-temple-organic-model.3dm",
+            "version": "7",
+            "file_size": "30MB",
+            "description": "Organic form development model"
+          }
+        ],
+        "renders": [
+          {
+            "filename": "lotus-temple-interior-render.jpg",
+            "path": "models/renders/lotus-temple-interior-render.jpg",
+            "software": "V-Ray",
+            "resolution": "3840x2160",
+            "file_size": "18MB",
+            "lighting_setup": "sacred_lighting",
+            "description": "Interior render with sacred lighting effects"
+          }
+        ]
+      },
+      
+      "documents": {
+        "specifications": [
+          {
+            "filename": "lotus-temple-specifications.pdf",
+            "path": "documents/specifications/lotus-temple-specifications.pdf",
+            "title": "Technical Specifications",
+            "pages": 75,
+            "file_size": "15MB",
+            "version": "1.0"
+          }
+        ],
+        "presentations": [
+          {
+            "filename": "lotus-temple-client-presentation.pdf",
+            "path": "documents/presentations/lotus-temple-client-presentation.pdf",
+            "title": "Client Presentation",
+            "pages": 50,
+            "file_size": "25MB",
+            "version": "final"
+          }
+        ]
+      }
+    },
+    
+    "description": {
+      "short": "A sacred space inspired by the lotus flower, creating a serene environment for meditation and spiritual connection.",
+      "long": "The Lotus Temple represents a profound exploration of sacred architecture, where organic form meets spiritual function to create a space of deep contemplation and connection. This 5,000-square-foot temple draws inspiration from the lotus flower, symbolizing purity, enlightenment, and spiritual growth.",
+      "concept": "The design concept emerged from the lotus flower's symbolic meaning in various spiritual traditions. The building's form mimics the lotus's organic structure, with petal-like spaces that open to the sky, creating a natural flow of light and energy throughout the sacred space.",
+      "challenges": [
+        "Creating organic forms that maintain structural integrity",
+        "Integrating natural light while maintaining sacred atmosphere",
+        "Designing acoustics for meditation and spiritual practices",
+        "Balancing modern construction with traditional spiritual principles"
+      ],
+      "solutions": [
+        "Advanced concrete shell technology with natural stone cladding",
+        "Strategic skylight placement with light diffusion systems",
+        "Custom acoustic design optimized for meditation and chanting",
+        "Integration of traditional spiritual principles with modern design"
+      ]
+    },
+    
+    "features": {
+      "architectural": [
+        "Lotus-inspired organic form with petal-like spaces",
+        "Central sanctuary with natural light from above",
+        "Circular meditation chambers around central space",
+        "Natural stone construction with organic detailing"
+      ],
+      "sustainable": [
+        "Passive solar design with natural ventilation",
+        "Local stone and sustainable materials",
+        "Natural spring water integration",
+        "Minimal energy consumption through passive design"
+      ],
+      "spiritual": [
+        "Sacred geometry principles in design",
+        "Acoustic optimization for meditation and chanting",
+        "Natural light integration for spiritual practices",
+        "Integration with surrounding landscape and energy"
+      ]
+    },
+    
+    "impact": {
+      "environmental": {
+        "energy_savings": "80% through passive design",
+        "water_savings": "Natural spring water system",
+        "carbon_reduction": "60% through sustainable materials",
+        "waste_diverted": "90% construction waste diverted"
+      },
+      "social": {
+        "community_engagement": "Sacred space for spiritual community",
+        "educational_value": "Demonstration of sacred architecture",
+        "accessibility": "Universal access to spiritual practices"
+      },
+      "spiritual": {
+        "meditation_capacity": "200 people",
+        "ceremony_spaces": "Multiple sacred spaces",
+        "healing_environment": "Natural materials and forms",
+        "energy_flow": "Optimized for spiritual practices"
+      }
+    },
+    
+    "lessons_learned": [
+      "Organic forms can be successfully integrated with modern construction",
+      "Sacred spaces require careful attention to acoustics and light",
+      "Natural materials enhance spiritual atmosphere",
+      "Traditional principles can inform modern sacred architecture"
+    ],
+    
+    "future_considerations": [
+      "Potential for additional meditation spaces",
+      "Integration of renewable energy systems",
+      "Expansion of spiritual programming",
+      "Development of similar sacred spaces"
+    ],
+    
+    "metadata": {
+      "created": "2022-01-15T10:00:00Z",
+      "last_updated": "2023-03-15T14:30:00Z",
+      "version": "1.0",
+      "author": "Alex Chen",
+      "tags": ["cultural", "sacred", "lotus", "temple", "spiritual", "organic-forms", "meditation", "sacred-architecture"],
+      "visibility": "public",
+      "featured": true,
+      "portfolio_order": 4
+    }
+  }
+}

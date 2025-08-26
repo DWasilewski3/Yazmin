@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Yazmin Aguilar Architecture & Design</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+                            <div class="nav-logo">
+                    <h2>Yazmin Aguilar</h2>
+                </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="awards.html" class="nav-link">Awards</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Get in Touch</h1>
+                <p class="page-subtitle">Let's discuss your next project</p>
+            </div>
+        </section>
+
+        <section class="contact-hero">
+            <div class="container">
+                <div class="contact-intro">
+                    <h2>Ready to Create Something Extraordinary?</h2>
+                    <p>I'm always excited to explore new opportunities and collaborate on innovative projects. Whether you have a specific vision in mind or are looking for creative inspiration, I'd love to hear from you. Let's start a conversation about how we can bring your architectural dreams to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-section">
+                        <h2>Send a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="project-type">Project Type</label>
+                                <select id="project-type" name="project-type">
+                                    <option value="">Select a project type</option>
+                                    <option value="residential">Residential</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="cultural">Cultural/Religious</option>
+                                    <option value="sustainable">Sustainable Design</option>
+                                    <option value="experimental">Experimental/Conceptual</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="budget">Project Budget Range</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Select budget range</option>
+                                    <option value="under-100k">Under $100,000</option>
+                                    <option value="100k-500k">$100,000 - $500,000</option>
+                                    <option value="500k-1m">$500,000 - $1,000,000</option>
+                                    <option value="1m-5m">$1,000,000 - $5,000,000</option>
+                                    <option value="over-5m">Over $5,000,000</option>
+                                    <option value="to-be-determined">To be determined</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="timeline">Project Timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">Select timeline</option>
+                                    <option value="immediate">Immediate (0-3 months)</option>
+                                    <option value="short-term">Short-term (3-6 months)</option>
+                                    <option value="medium-term">Medium-term (6-12 months)</option>
+                                    <option value="long-term">Long-term (1+ years)</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Project Description *</label>
+                                <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, vision, and any specific requirements..." required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" value="yes">
+                                    <span class="checkmark"></span>
+                                    Subscribe to my newsletter for design insights and project updates
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact-info-section">
+                        <div class="contact-info">
+                            <h2>Contact Information</h2>
+                            
+                            <div class="info-item">
+                                <h3>Studio Address</h3>
+                                <p>1234 Design Street<br>
+                                San Francisco, CA 94102<br>
+                                United States</p>
+                            </div>
+                            
+                            <div class="info-item">
+                                <h3>Email</h3>
+                                <p><a href="mailto:hello@yazminaguilar.design">hello@yazminaguilar.design</a></p>
+                            </div>
+                            
+                            <div class="info-item">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                            </div>
+                            
+                            <div class="info-item">
+                                <h3>Office Hours</h3>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                                Saturday: 10:00 AM - 4:00 PM<br>
+                                Sunday: Closed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-connect">
+                            <h3>Connect Online</h3>
+                            <div class="social-links-large">
+                                <a href="https://www.linkedin.com/in/yazmin-aguilar-44818a144/" class="social-link-large">
+                                    <span class="social-icon">💼</span>
+                                    <span>LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="studio-image">
+                            <div class="image-placeholder">
+                                <span>Studio Space</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>What types of projects do you take on?</h3>
+                        <p>I work on a wide range of projects including residential homes, commercial spaces, cultural buildings, and experimental designs. I'm particularly passionate about sustainable architecture and innovative use of materials.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What is your typical project timeline?</h3>
+                        <p>Project timelines vary depending on scope and complexity. Small residential projects typically take 6-12 months, while larger commercial or cultural projects can take 18-36 months from concept to completion.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you work internationally?</h3>
+                        <p>Yes, I'm open to international projects and have experience working with clients worldwide. I can travel for site visits and maintain regular communication through video calls and digital collaboration tools.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What is your design process?</h3>
+                        <p>My process begins with discovery and understanding your vision, followed by conceptualization, detailed development, and finally realization. I maintain close collaboration throughout to ensure the final result exceeds expectations.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>How do you handle sustainability in your projects?</h3>
+                        <p>Sustainability is fundamental to my design approach. I prioritize energy efficiency, sustainable materials, and environmentally responsible construction methods in every project, regardless of size or budget.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What are your consultation fees?</h3>
+                        <p>I offer an initial consultation at no cost to discuss your project and determine if we're a good fit. For ongoing services, fees are typically structured as a percentage of project cost or hourly rates, depending on the project type.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Yazmin Aguilar</h3>
+                    <p>Architecture & Design</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>hello@yazminaguilar.design</p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/yazmin-aguilar-44818a144/" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Yazmin Aguilar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
